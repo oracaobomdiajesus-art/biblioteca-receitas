@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca de Receitas Espirituais e Alimentícias</title>
+  <meta name="description" content="Receitas espirituais e alimentícias, com passo a passo, quando fazer e a fonte de cada uma.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <a href="#" class="marca">
+      <span class="marca-icone" aria-hidden="true">🌿</span>
+      <span>
+        <span class="marca-titulo">Biblioteca de Receitas</span>
+        <span class="marca-sub">Espirituais e Alimentícias</span>
+      </span>
+    </a>
+  </header>
+
+  <main id="conteudo">
+    <section id="lista">
+      <div class="intro">
+        <h1>Receitas para cuidar do corpo e da alma</h1>
+        <p>Cada receita traz o passo a passo, quando fazer e de onde veio a indicação.</p>
+      </div>
+
+      <div class="ferramentas">
+        <input type="search" id="busca" placeholder="Buscar receita..." aria-label="Buscar receita">
+        <div class="filtros" role="group" aria-label="Filtrar por tipo">
+          <button class="filtro ativo" data-tipo="">Todas</button>
+          <button class="filtro" data-tipo="Espiritual">Espirituais</button>
+          <button class="filtro" data-tipo="Alimentícia">Alimentícias</button>
+        </div>
+      </div>
+
+      <div id="cartoes" class="cartoes"></div>
+      <p id="vazio" class="vazio" hidden>Nenhuma receita encontrada.</p>
+    </section>
+
+    <article id="detalhe" hidden></article>
+  </main>
+
+  <footer class="rodape">
+    <p>Biblioteca de Receitas Espirituais e Alimentícias</p>
+  </footer>
+
+  <script src="receitas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
